@@ -43,7 +43,7 @@ I am looking for highly motivated students, visitors and researchers willing to 
 
 <strong>Short Bio</strong> 
 &nbsp;
-Before joining UGR, I was a postdoctoral researcher and DDSA Fellow at the <a href='https://www.compute.dtu.dk/english/research/research-sections/cogsys'>Section for Cognitive Systems</a>, <a href='https://www.compute.dtu.dk/english'>DTU Compute</a>, <a href='https://www.dtu.dk/english/'>Technical University of Denmark</a>, in <a href='https://frellsen.org/'>Jes Frellsen's</a> group, and affiliated with the <a href='https://www.aicentre.dk/'>Pioneer Centre for Artificial Intelligence</a>.
+Before joining UGR, I was a postdoctoral researcher and DDSA Fellow at the <a href='https://www.compute.dtu.dk/english/research/research-sections/cogsys'>Section for Cognitive Systems</a>, <a href='https://www.compute.dtu.dk/english'>DTU Compute</a>, <a href='https://www.dtu.dk/english/'>Technical University of Denmark</a>, in <a href='https://frellsen.org/'>Prof. Jes Frellsen's</a> group, and affiliated with the <a href='https://www.aicentre.dk/'>Pioneer Centre for Artificial Intelligence</a>.
 I completed my PhD in Probabilistic Machine Learning at <a href='https://www.uc3m.es/home'>UC3M</a>, where I was supervised by <a href='https://www.tsc.uc3m.es/~antonio/antonio_artes/Home.html'>Prof. Antonio Artés-Rodríguez</a> 
 and 
   <a href='https://www.tsc.uc3m.es/~olmos/'>Dr. Pablo M. Olmos</a> 
